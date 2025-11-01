@@ -5,8 +5,8 @@ Small MCP (Model Context Protocol) helper that fetches health-plan data from a l
 
 This repository contains a tiny MCP server implemented in TypeScript that calls a local service which exposes health data at:
 
-- `http://localhost:3000/getHealthDatachange` — returns health data (plan-level)
-- `http://localhost:3000/getHealthDatachange/{user}` — returns health data for a specific user
+- `/getHealthDatachange` — returns health data (plan-level)
+- `getHealthDatachange/{user}` — returns health data for a specific user
 
 Contents
 - `src/index.ts` — entry point (MCP server and tool handlers)
@@ -14,6 +14,15 @@ Contents
 - `package.json` — project manifest (build script)
 
 Quick start
+
+
+
+Initialize a new npm project
+npm init -y
+
+Install dependencies
+npm install @modelcontextprotocol/sdk zod@3
+npm install -D @types/node typescript**
 
 Prerequisites
 - Node.js (16+ recommended)
@@ -76,9 +85,4 @@ Next steps you might want me to do
 - Add `src/types.ts` and import the interfaces (I prepared this earlier).
 - Persist last responses into a `mock/` file for offline test runs.
 - Add a start script to `package.json` (for example `start: node build/index.js`).
-
-License: ISC
-
-----
-If you want, I can create any of the next-steps now — tell me which one and I'll implement it.
 
